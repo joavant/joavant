@@ -6,7 +6,7 @@
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=joavant"><img src="https://www.gitskins.com/api/section/hero?username=joavant&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F222998120%3Fv%3D4" alt="joavant hero visual" /></a>
 </p>
 
-<p><b>Freelance developer or consultant</b></p>
+<p><b>Student</b></p>
 
 </div>
 
@@ -41,16 +41,3 @@
 <a href="https://github.com/joavant">GitHub</a> · <a href="https://joavant.github.io/portfolio/">Website</a>
 
 <p align="center"><sub>joavant · Creative portfolio generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=joavant">GitSkins</a></sub></p>
-
-<!-- gitskins:architecture -->
-### How [Jarvis](https://github.com/joavant/Jarvis) works
-
-J.A.R.V.I.S.
-
-<a href="https://github.com/joavant/Jarvis"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/repo-diagram/image?owner=joavant&amp;repo=Jarvis&amp;theme=dark&amp;v=1798549596027">
-  <img alt="Architecture diagram of joavant/Jarvis" src="https://www.gitskins.com/api/repo-diagram/image?owner=joavant&amp;repo=Jarvis&amp;theme=light&amp;v=1798549596027">
-</picture></a>
-
-<sub>Drawn from the code by <a href="https://www.gitskins.com">GitSkins</a></sub>
-<!-- /gitskins:architecture -->
